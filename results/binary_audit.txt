@@ -1,0 +1,3 @@
+results/cert_rn_cavity_O0: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0 bad_math_sym=0
+results/cert_rn_cavity_O2: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0 bad_math_sym=0
+results/cert_rn_cavity_san: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=1 bad_math_sym=0

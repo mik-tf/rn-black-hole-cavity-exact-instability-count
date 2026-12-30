@@ -1,0 +1,3 @@
+  [PASS] In-memory outward-decimal mutation and missing-input self-test rejected mutants
+OUTWARD DECIMAL CHECK: cert_rows=33, readme_rows=4, release_readme_rows=4, paper_rows=11, errors=0
+ALL OUTWARD DECIMALS CONTAINED

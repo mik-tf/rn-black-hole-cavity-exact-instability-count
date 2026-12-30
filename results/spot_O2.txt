@@ -1,0 +1,28 @@
+=== RN Black-Hole Cavity Exact Instability Count (--spot) ===
+Benchmark 1: M=1, Q=4/5, q=2, mu=1/4, l=0, rp=1.6, rm=0.4, a=1.0
+  b1_rp                  = [1.5999999999999998, 1.6000000000000004] ([0x1.9999999999999p+0, 0x1.999999999999bp+0], rad=2.2204460492503131e-16)
+  b1_rm                  = [0.3999999999999998, 0.40000000000000014] ([0x1.9999999999996p-2, 0x1.999999999999cp-2], rad=1.6653345369377349e-16)
+  b1_h_b3                = [1.117261761177438, 1.1172617611831431] ([0x1.1e04dde55415ep+0, 0x1.1e04dde55a5bbp+0], rad=2.8524960171694147e-12)
+  b1_h_b6                = [-0.8810202974388155, -0.88102029743389764] ([-0x1.c31517a9394bap-1, -0x1.c31517a92e7b2p-1], rad=2.4589219549397968e-12)
+  b1_h_b9                = [0.85340322926855305, 0.85340322927370871] ([0x1.b4f144a004b93p-1, 0x1.b4f144a0100f9p-1], rad=2.577826840877151e-12)
+  b1_r1                  = [4.1683079616725446, 4.1683079616818582] ([0x1.0ac58ec1c28f6p+2, 0x1.0ac58ec1c51ecp+2], rad=4.6567194544877566e-12)
+  b1_r2                  = [7.2115970478486293, 7.2115970478579419] ([0x1.cd8ace581c292p+2, 0x1.cd8ace581eb87p+2], rad=4.6562753652779066e-12)
+  b1_r3                  = [10.324906711117362, 10.324906711140646] ([0x1.4a65a2c24ffffp+3, 0x1.4a65a2c253332p+3], rad=1.1641354547009542e-11)
+  Bench1 contour t=0.0: PASS (segs=182, sides=[90,24,44,24], W=[0,1,2], min|D|>=0.10457898854971946)
+  Bench1 contour t=0.5: PASS (segs=1217, sides=[345,234,387,251], W=[0,1,2], min|D|>=0.12975045679265853)
+  Bench1 contour t=1.0: PASS (segs=2902, sides=[1231,470,695,506], W=[0,1,2], min|D|>=0.068426893219074649)
+Benchmark 2: M=1, Q=3/5, q=5/2, mu=1/5, l=1, rp=1.8, rm=0.2, a=5/6
+  b2_h_b4                = [5.1072949425572016, 5.1072949425604897] ([0x1.46ddeb9b53ccep+2, 0x1.46ddeb9b54b44p+2], rad=1.6440182548649319e-12)
+  b2_h_b8                = [-3.9393640335884133, -3.9393640335850057] ([-0x1.f83d14a5a6834p+1, -0x1.f83d14a5a4a3bp+1], rad=1.7037482535897653e-12)
+  b2_r1                  = [6.5291493243305023, 6.5291493243421437] ([0x1.a1dd9520acccep+2, 0x1.a1dd9520b0001p+2], rad=5.8206772735047708e-12)
+  Bench2 contour t=1.0: PASS (segs=1388, sides=[566,188,329,305], W=[0,1], min|D|>=0.014960337712795876)
+Sabotage controls (positive control passed; testing S1..S8 mutants):
+  S1: REJECTED (reason=MXCSR_ROUNDING)
+  S2: REJECTED (reason=FROBENIUS_MAJORANT)
+  S3: REJECTED (reason=PICARD_ENCLOSURE)
+  S4: REJECTED (reason=SIGN_DEFINITENESS)
+  S5: REJECTED (reason=SIGN_DEFINITENESS)
+  S6: REJECTED (reason=CONTOUR_BOUND_A)
+  S7: REJECTED (reason=CONTOUR_WINDING_MISMATCH)
+  S8: REJECTED (reason=CONTOUR_MAX_DEPTH)
+ALL CERTIFICATIONS PASSED

@@ -1,0 +1,5 @@
+name = "rn_cavity_index"
+defaultTargets = ["RNCavity"]
+
+[[lean_lib]]
+name = "RNCavity"

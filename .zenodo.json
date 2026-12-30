@@ -1,0 +1,34 @@
+{
+  "title": "Exact Superradiant Instability Mode Count for a Charged Klein-Gordon Field in a Subextremal Reissner-Nordstrom Black-Hole Cavity",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-28",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/rn-black-hole-cavity-exact-instability-count",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "<p>We prove an exact global index theorem for the linear charged massive Klein-Gordon equation on any subextremal Reissner-Nordstrom black hole (M = 1, 0 &lt; Q &lt; 1, q &gt; 0, mu &gt;= 0, integer l &gt;= 0) enclosed in a fixed reflecting Dirichlet mirror at radius b &gt; r_+. Let h(r) be the unique real zero-frequency (z = omega - qQ/r_+ = 0) solution normalized by h -&gt; 1 and h_x -&gt; 0 at the event horizon x -&gt; -infinity. We prove analytically that the exact number of growing superradiant instability modes (Im(omega) &gt; 0, counted with multiplicity) equals the exact number of zeros of h(r) in the open cavity interval (r_+, b). The analytic proof combines a uniform upper-half-plane energy bound |z| &lt; A(b), conserved real-axis horizon flux forbidding nonzero real modes, exact Wronskian simplicity at the continuous-spectrum threshold z = 0, a homotopy t in [0, 1] connecting the physical quadratic pencil to a self-adjoint Sturm-Liouville problem, and half-line Sturm oscillation. We pair the analytic proof with a zero-libm directed-rounding C99 interval certifier (MXCSR RC = +inf, zero FMA/hwsqrt/x87/libm, byte-identical -O0 == -O2 == UBSan+ASan, 8/8 negative-control sabotage rejections) for the benchmark enclosures and continuum contour windings, 50-digit mpmath and SymPy cross-checks, and a zero-sorry Lean 4.36.0 conditional algebraic and combinatorial kernel (neither the analytic ODE proof nor the C99 intervals are derived inside Lean).</p>",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Reissner-Nordstrom black hole",
+    "charged black-hole bomb",
+    "superradiant instability",
+    "quadratic operator pencil",
+    "Sturm oscillation",
+    "interval arithmetic",
+    "Lean 4",
+    "computer-assisted proof"
+  ],
+  "language": "eng"
+}

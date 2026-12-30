@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this paper or its verification artifacts, please cite it using these metadata."
+title: "Exact Superradiant Instability Mode Count for a Charged Klein-Gordon Field in a Subextremal Reissner-Nordstrom Black-Hole Cavity"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: "2026-12-30"
+version: "1.0"
+license: CC-BY-4.0
+url: "https://github.com/mik-tf/rn-black-hole-cavity-exact-instability-count"
+repository-code: "https://github.com/mik-tf/rn-black-hole-cavity-exact-instability-count"
+keywords:
+  - Reissner-Nordstrom black hole
+  - charged black-hole bomb
+  - superradiant instability
+  - quadratic operator pencil
+  - Sturm oscillation
+  - interval arithmetic
+  - Lean 4
+  - computer-assisted proof

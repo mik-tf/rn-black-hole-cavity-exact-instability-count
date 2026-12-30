@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.o
+*.out
+results/cert_rn_cavity_O0
+results/cert_rn_cavity_O2
+results/cert_rn_cavity_san
+lean/.lake/

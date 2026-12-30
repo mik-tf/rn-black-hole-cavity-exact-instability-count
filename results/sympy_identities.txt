@@ -1,0 +1,6 @@
+=== SymPy Exact Symbolic Identities ===
+  [PASS] f'(r) = 2*(r - Q^2)/r^3 verified identically for rp+rm=2, rp*rm=Q^2
+  [PASS] Polynomial ODE P2*y'' + P1*y' + P0*y = 0 verified symbolically
+  [PASS] Conserved real-z flux d/dx Im(conj(R)*R_x) == 0 verified
+  [PASS] Marginal Wronskian d/dx Im(h*g_x - h_x*g) == 0 verified
+  [PASS] Horizon indicial identity 2*(r_+ - Q^2) = r_+*(r_+ - r_-) verified

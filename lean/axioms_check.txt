@@ -1,0 +1,9 @@
+'RNCavity.pencil_energy_bound' does not depend on any axioms
+'RNCavity.real_axis_flux_noncrossing' does not depend on any axioms
+'RNCavity.marginal_zero_simple' does not depend on any axioms
+'RNCavity.halfPlane_segment_avoids_zero' does not depend on any axioms
+'RNCavity.edgeCrossStep_neg_strict' depends on axioms: [propext, Quot.sound]
+'RNCavity.homotopy_slab_chain_constant' depends on axioms: [propext]
+'RNCavity.rn_cavity_exact_instability_count' does not depend on any axioms
+'RNCavity.benchmark1_exact_counts' does not depend on any axioms
+'RNCavity.benchmark1_corridor_homotopy' depends on axioms: [propext]

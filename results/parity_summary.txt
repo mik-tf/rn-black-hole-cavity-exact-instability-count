@@ -1,0 +1,4 @@
+Spot parity: -O0 == -O2 == UBSan+ASan (byte-identical)
+ca4cf7ab8926e2e02969ab10885669b847f5d5a34f8f2db7138c6f069517d231  results/spot_O0.txt
+ca4cf7ab8926e2e02969ab10885669b847f5d5a34f8f2db7138c6f069517d231  results/spot_O2.txt
+ca4cf7ab8926e2e02969ab10885669b847f5d5a34f8f2db7138c6f069517d231  results/spot_san.txt

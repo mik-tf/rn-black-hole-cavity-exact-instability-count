@@ -1,0 +1,9 @@
+=== Adversarial Boundary-Hypothesis Scan ===
+Theorem 1.1 hypotheses: M=1, 0 < Q < 1, q > 0, mu >= 0, integer l >= 0, b > r_+.
+  [massless_mu0] Q=0.8, q=2.0, mu=0, l=0, b=6.0: fp=0.46875, A(b)=0.73333333, zeros=1 -> PASS
+  [higher_l2] Q=0.8, q=3.0, mu=0.1, l=2, b=7.0: fp=0.46875, A(b)=1.1571429, zeros=2 -> PASS
+  [near_extremal_Q0.99] Q=0.99, q=2.0, mu=0.2, l=0, b=5.0: fp=0.21668755, A(b)=1.3392175, zeros=3 -> PASS
+  [narrow_cavity] Q=0.8, q=2.0, mu=0.25, l=0, b=1.9: fp=0.46875, A(b)=0.15789474, zeros=0 -> PASS
+  [marginal_wall_b_eq_r1] h(r_1)=0 -> x_m'(0) = 1/h_x(r_1)^2 = +2.7887112 > 0 (zero moves to r > b for kappa > 0, excluded from (r_+, b)) -> PASS
+  [extremal_Q1_excluded] Q=1 gives f'(r_+)=0 (non-exponential tortoise tail); explicitly excluded by 0 < Q < 1 hypothesis -> PASS
+STATUS: PASS (all hypothesis boundaries and exclusion regimes verified)

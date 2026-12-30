@@ -1,0 +1,16 @@
+COMPILER: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+results/cert_rn_cavity_O0: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0 bad_math_sym=0
+results/cert_rn_cavity_O2: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0 bad_math_sym=0
+results/cert_rn_cavity_san: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=1 bad_math_sym=0
+CLI sabotage S1: exit=2 (SABOTAGE S1 REJECTED AS EXPECTED (reason=MXCSR_ROUNDING))
+CLI sabotage S2: exit=2 (SABOTAGE S2 REJECTED AS EXPECTED (reason=FROBENIUS_MAJORANT))
+CLI sabotage S3: exit=2 (SABOTAGE S3 REJECTED AS EXPECTED (reason=PICARD_ENCLOSURE))
+CLI sabotage S4: exit=2 (SABOTAGE S4 REJECTED AS EXPECTED (reason=SIGN_DEFINITENESS))
+CLI sabotage S5: exit=2 (SABOTAGE S5 REJECTED AS EXPECTED (reason=SIGN_DEFINITENESS))
+CLI sabotage S6: exit=2 (SABOTAGE S6 REJECTED AS EXPECTED (reason=CONTOUR_BOUND_A))
+CLI sabotage S7: exit=2 (SABOTAGE S7 REJECTED AS EXPECTED (reason=CONTOUR_WINDING_MISMATCH))
+CLI sabotage S8: exit=2 (SABOTAGE S8 REJECTED AS EXPECTED (reason=CONTOUR_MAX_DEPTH))
+ca4cf7ab8926e2e02969ab10885669b847f5d5a34f8f2db7138c6f069517d231  results/spot_O0.txt
+ca4cf7ab8926e2e02969ab10885669b847f5d5a34f8f2db7138c6f069517d231  results/spot_O2.txt
+ca4cf7ab8926e2e02969ab10885669b847f5d5a34f8f2db7138c6f069517d231  results/spot_san.txt
+GCC15_HARBOR_OK
