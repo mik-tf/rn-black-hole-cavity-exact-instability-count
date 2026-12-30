@@ -2,7 +2,7 @@
 title: "Exact Superradiant Instability Mode Count for a Charged Klein-Gordon Field in a Subextremal Reissner-Nordstrom Black-Hole Cavity"
 description: "We prove analytically that for any subextremal Reissner-Nordstrom black hole in a spherical Dirichlet cavity (r = b > r_+), the exact number of growing superradiant Klein-Gordon instability modes (Im(omega) > 0, counted with multiplicity) equals the zero count of the real zero-frequency solution h(r) in (r_+, b), paired with C99 interval certificates and Lean 4.36.0."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-28"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 83C57, 34B24, 34L40, 47A56, 65G20.
 
-*Version 1.0, 2026-12-30. Research paper. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-28. DOI: [10.5281/zenodo.25798685](https://doi.org/10.5281/zenodo.25798685). Research paper. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -296,7 +296,7 @@ Three scope boundaries apply. First, Theorem 1.1 governs the linearized charged 
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/rn-black-hole-cavity-exact-instability-count; the archived DOI is added in version 1.0.1. All source code, Lean 4 proofs, verification logs, and figure scripts live in `code/`, `lean/`, `results/`, and `figures/`. The standalone C99 certifier (`code/cert_rn_cavity.c`, `code/rn_interval.h`) compiles cleanly under `-std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno`, producing byte-identical `--spot` output across `-O0`, `-O2`, and `-O1 -fsanitize=undefined,address`. Run `bash verify.sh --fast` for all spot, parity, sabotage, outward-decimal, SymPy, and Lean 4 checks, or `bash verify.sh` for the full 50-digit mpmath and continuous homotopy corridor sweep.
+The code and data are archived at https://github.com/mik-tf/rn-black-hole-cavity-exact-instability-count (DOI: 10.5281/zenodo.25798685). All source code, Lean 4 proofs, verification logs, and figure scripts live in `code/`, `lean/`, `results/`, and `figures/`. The standalone C99 certifier (`code/cert_rn_cavity.c`, `code/rn_interval.h`) compiles cleanly under `-std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno`, producing byte-identical `--spot` output across `-O0`, `-O2`, and `-O1 -fsanitize=undefined,address`. Run `bash verify.sh --fast` for all spot, parity, sabotage, outward-decimal, SymPy, and Lean 4 checks, or `bash verify.sh` for the full 50-digit mpmath and continuous homotopy corridor sweep.
 
 # Acknowledgements {#sec.ack .unnumbered}
 

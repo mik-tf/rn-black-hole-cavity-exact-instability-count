@@ -2,7 +2,7 @@
 title: "Counting Black-Hole Bomb Instabilities From a Single Real Wave"
 description: "An accessible introduction to an exact index theorem showing that the number of exponentially growing superradiant modes of a charged scalar field around a Reissner-Nordstrom black hole in a reflecting cavity equals the number of radial nodes of one zero-frequency wave."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-28"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -26,7 +26,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Reissner-Nordstrom black hole, charged black-hole bomb, superradiance, Sturm oscillation, index theorem, interval arithmetic, Lean 4.
 
-*Version 1.0, 2026-12-30. Companion introduction to the research paper. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-28. DOI: [10.5281/zenodo.25798685](https://doi.org/10.5281/zenodo.25798685). Companion introduction to the research paper. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # The charged black-hole bomb and why complex searches struggle {#sec.intro}
 

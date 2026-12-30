@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-28.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798685.svg)](https://doi.org/10.5281/zenodo.25798685)
 
 Analytic proof establishing that for any subextremal Reissner-Nordstrom black hole ($M = 1$, $0 < Q < 1$, $q > 0$, $\mu \ge 0$, $\ell \ge 0$) enclosed in a Dirichlet mirror at $b > r_+$, the exact number of growing superradiant instability modes ($\mathrm{Im}(\omega) > 0$, counted with determinant multiplicity) equals the exact number of zeros of the real zero-frequency solution $h(r)$ in $(r_+, b)$. The benchmark enclosures and continuum contour windings are certified by a zero-libm directed-rounding C99 interval certifier (`code/`) cross-checked by SymPy and 50-digit mpmath, and conditional algebraic/combinatorial implications are checked in Lean 4.36.0 (`lean/`, without deriving the analytic ODE proof or C99 intervals inside Lean).
 
